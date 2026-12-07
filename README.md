@@ -1,4 +1,4 @@
-# camilohe.com — Hugo site
+# Camilo Estevez · personal site (Hugo prototype)
 
 **Preview:** [https://camilohe-com-hugo-muse.camilohe.workers.dev/](https://camilohe-com-hugo-muse.camilohe.workers.dev/) — a prototype for camilohe.com (secondary camiloestevez.com) until one of three prototype sites is promoted.
 
