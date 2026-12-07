@@ -8,6 +8,15 @@ enableRobotsTXT = true
 [params]
   description = "Software Engineer in Ottawa, ON, Canada"
   author = "Camilo Estevez"
+  # Header brand. PaperMod otherwise falls back to site title; keep the label explicit.
+  label.text = "Camilo Estevez"
+
+  # Favicon set rendered from static/favicon.svg.
+  assets.favicon = "/favicon.svg"
+  assets.favicon16x16 = "/favicon-16x16.png"
+  assets.favicon32x32 = "/favicon-32x32.png"
+  assets.apple_touch_icon = "/apple-touch-icon.png"
+  assets.safari_pinned_tab = "/favicon.svg"
 
   # Profile mode (home page hero)
   profileMode.enabled = true

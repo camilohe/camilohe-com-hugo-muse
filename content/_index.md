@@ -1,5 +1,5 @@
 ---
-title: "Home"
+title: "Camilo Estevez"
 date: 2026-10-05
 description: "Camilo Estevez — Software Engineer in Ottawa, Canada"
 ---
