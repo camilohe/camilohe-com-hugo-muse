@@ -13,7 +13,7 @@ jobs:
     permissions:
       issues: write
     env:
-      PINNED_HUGO_VERSION: "0.167.0"
+      PINNED_HUGO_VERSION: "0.171.2"
     steps:
       - name: Compare with latest Hugo release
         id: compare
