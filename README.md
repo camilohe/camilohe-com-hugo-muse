@@ -1,5 +1,7 @@
 # camilohe.com — Hugo site
 
+**Preview:** [https://camilohe-com-hugo-muse.camilohe.workers.dev/](https://camilohe-com-hugo-muse.camilohe.workers.dev/) — a prototype for camilohe.com (secondary camiloestevez.com) until one of three prototype sites is promoted.
+
 Personal website + blog for Camilo Estevez, built with [Hugo](https://gohugo.io/) (extended) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme (vendored under `themes/PaperMod`, MIT-licensed).
 
 ## Local development
