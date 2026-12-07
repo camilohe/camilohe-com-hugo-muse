@@ -4,7 +4,7 @@ Personal website + blog for Camilo Estevez, built with [Hugo](https://gohugo.io/
 
 ## Local development
 
-Requires the Hugo **extended** binary (pinned version: `0.167.0`).
+Requires the Hugo **extended** binary (pinned version: `0.171.2`).
 
 ```bash
 hugo server -D        # live-reload dev server, includes drafts
@@ -27,14 +27,14 @@ Push this repo to GitHub, then in the Cloudflare dashboard connect the repositor
 | Deploy command                          | `npx wrangler deploy`          |
 | Non-production branch deploy command    | `npx wrangler versions upload` |
 | Root directory                          | `/`                            |
-| Build variable                          | `HUGO_VERSION` = `0.167.0`     |
+| Build variable                          | `HUGO_VERSION` = `0.171.2`     |
 
 `wrangler.jsonc` has no Worker script. It serves Hugo's `public/` output as static assets. `not_found_handling` is `404-page` because the theme writes `public/404.html`; a missing URL then returns that page with HTTP 404. Hugo's pretty URLs (`/about/index.html`) are served by the default `html_handling` of `auto-trailing-slash`.
 
 Notes:
 
 - PaperMod is vendored under `themes/PaperMod/`. The build image's checkout already contains the theme, so there is no fetch step. `git` is on the image if the theme is later switched back to a submodule.
-- `HUGO_VERSION` is a **build** variable (**Settings → Build → Build variables and secrets**). Workers Builds installs Hugo extended at that version; `0.167.0` downloads `hugo_extended_0.167.0_linux-amd64.tar.gz`. Without it, the image default is extended `0.147.7`, which is not the version pinned in `.github/workflows/ci.yml`. Do not set this in Wrangler `vars` — those are runtime bindings, and an assets-only Worker cannot take them.
+- `HUGO_VERSION` is a **build** variable (**Settings → Build → Build variables and secrets**). Workers Builds installs Hugo extended at that version; `0.171.2` downloads `hugo_extended_0.171.2_linux-amd64.tar.gz`. Without it, the image default is extended `0.147.7`, which is not the version pinned in `.github/workflows/ci.yml`. Do not set this in Wrangler `vars` — those are runtime bindings, and an assets-only Worker cannot take them.
 - The dashboard may label the non-production command **Preview command**. Set it to `npx wrangler versions upload` so other branches upload a version without promoting it. Keep `HUGO_VERSION` in sync with `hugo-version` in `.github/workflows/ci.yml`.
 
 ## Security updates
