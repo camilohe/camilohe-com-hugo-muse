@@ -34,7 +34,7 @@ enableRobotsTXT = true
     { name = "github", url = "https://github.com/camilohe" },
     { name = "linkedin", url = "https://www.linkedin.com/in/camilohe" },
     { name = "stackoverflow", url = "https://stackoverflow.com/users/380233/camilo-estevez" },
-    { name = "rss", url = "index.xml" },
+    { name = "rss", url = "/rss.xml" },
   ]
 
   # Syntax highlighting: Chroma with a dark-friendly style
@@ -55,21 +55,36 @@ enableRobotsTXT = true
     url = "/"
     weight = 10
   [[menu.main]]
+    identifier = "blog"
+    name = "Blog"
+    url = "/blog/"
+    weight = 20
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects/"
+    weight = 30
+  [[menu.main]]
     identifier = "about"
     name = "About"
     url = "/about/"
-    weight = 20
-  [[menu.main]]
-    identifier = "posts"
-    name = "Posts"
-    url = "/posts/"
-    weight = 30
-  [[menu.main]]
-    identifier = "tags"
-    name = "Tags"
-    url = "/tags/"
     weight = 40
 
 [taxonomies]
   category = "categories"
   tag = "tags"
+
+# Posts feed at /rss.xml. Tag and category feeds stay on the built-in RSS
+# format (index.xml) so those URLs do not move.
+[outputFormats.postsfeed]
+  mediaType = "application/rss+xml"
+  baseName = "rss"
+  isPlainText = false
+  noUgly = true
+  notAlternative = true
+  rel = "alternate"
+  root = true
+
+[outputs]
+  home = ["HTML", "postsfeed"]
+  section = ["HTML"]
