@@ -1,0 +1,13 @@
+# Permanent redirects for public URLs that moved. Static rules first.
+# Cloudflare Workers static assets apply this file from the published output.
+/index.xml /rss.xml 301
+/posts/index.xml /rss.xml 301
+/posts/index.html /blog/ 301
+/posts/page/1/ /blog/ 301
+/posts/page/1 /blog/ 301
+/posts/page/1/index.html /blog/ 301
+/posts/ /blog/ 301
+/posts /blog/ 301
+/posts/:slug/index.html /blog/:slug/ 301
+/posts/:slug/ /blog/:slug/ 301
+/posts/:slug /blog/:slug/ 301

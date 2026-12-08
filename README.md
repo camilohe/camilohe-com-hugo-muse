@@ -16,7 +16,7 @@ hugo --gc --minify    # production build, output goes to public/
 New post:
 
 ```bash
-hugo new posts/my-post.md
+hugo new blog/my-post.md
 ```
 
 ## Deploying to Cloudflare Workers
@@ -64,7 +64,7 @@ Everything is Markdown files under `content/`. Edit, commit, push — Workers Bu
 **New post:**
 
 ```bash
-hugo new posts/my-post-title.md
+hugo new blog/my-post-title.md
 ```
 
 Frontmatter fields you'll use:
@@ -79,7 +79,7 @@ draft: false                # true = local preview only, excluded from productio
 ---
 ```
 
-**TIL convention:** short, single-idea notes get the `til` tag (e.g. `tags: ["til", "powershell"]`). Longer essays just omit it. Both live in `content/posts/` — no separate section needed.
+**TIL convention:** short, single-idea notes get the `til` tag (e.g. `tags: ["til", "powershell"]`). Longer essays just omit it. Both live in `content/blog/` — no separate section needed.
 
 **Updating:** edit the Markdown file (or its frontmatter — fix a typo in the title, retag a post) and push. The site rebuilds itself.
 
