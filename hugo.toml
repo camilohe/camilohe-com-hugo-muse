@@ -41,6 +41,9 @@ enableRobotsTXT = true
   # (PaperMod's dark theme pairs well with "github-dark" / "dracula" / "monokai")
   ShowCodeCopyButtons = true
 
+  [params.footer]
+    text = "Views are my own."
+
 [markup]
   [markup.highlight]
     style = "github-dark"
