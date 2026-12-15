@@ -40,6 +40,9 @@ enableRobotsTXT = true
   # Syntax highlighting: Chroma with a dark-friendly style
   # (PaperMod's dark theme pairs well with "github-dark" / "dracula" / "monokai")
   ShowCodeCopyButtons = true
+  # PaperMod post meta. Values come from Hugo's WordCount and ReadingTime.
+  ShowReadingTime = true
+  ShowWordCount = true
 
   [params.footer]
     text = "Views are my own."

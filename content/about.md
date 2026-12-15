@@ -2,6 +2,8 @@
 title: "About"
 date: 2026-10-05
 description: "About Camilo Estevez — Software Engineer in Ottawa, ON, Canada"
+ShowReadingTime: false
+ShowWordCount: false
 ---
 
 I'm a software engineer in Ottawa. Before that I was a developer, network admin and math and computer science teacher in Havana.
