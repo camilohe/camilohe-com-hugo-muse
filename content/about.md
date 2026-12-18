@@ -1,7 +1,7 @@
 ---
 title: "About"
 date: 2026-10-05
-description: "About Camilo Estevez — Software Engineer in Ottawa, ON, Canada"
+hideMeta: true
 ShowReadingTime: false
 ShowWordCount: false
 ---
